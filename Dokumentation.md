@@ -1,5 +1,4 @@
 # Indholdsfortegnelse
-***
 1. [Oversigt](url)
 2. [Kravspecifikation](url)
 3. [Benyttelse](url)
