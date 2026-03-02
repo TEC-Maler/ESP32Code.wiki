@@ -3,12 +3,14 @@
 
 # ER-Diagram
 ### Table 1: Users
-#### userId First name, Last name, Email, Role(admin/regular user).
+#### userId FirstName, LastName, Email, Role(admin/regular user).
 ### Table 2: Rooms
-#### roomId, BuildingId, DeviceId.
+#### roomId, roomName, BuildingId, DeviceId.
 ### Table 3: Devices
 #### DeviceId, DeviceLocation.
 ### Table 4: Device
 #### DeviceId, Temperature, Humidity, Co2, TimeOfMeasurement.
+### Table 5: Building
+#### BuildingId, BuildingName, BuildingLocation
 # Flowchart
 
