@@ -24,9 +24,7 @@ Buildings->Rooms is one-to-many
 ## Purpose
 ### Stores all system users.
 
-Primary Key
-
-* UserId  
+* Primary Key: UserId  
 * Attributes  
 * FirstName  
 * LastName  
