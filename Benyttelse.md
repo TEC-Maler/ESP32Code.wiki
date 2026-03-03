@@ -20,9 +20,9 @@ Buildings->Rooms is one-to-many
 <img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
 <details> <summary><strong>👤 Users</strong></summary>
-Purpose
+##Purpose
 
-Stores all system users.
+###Stores all system users.
 
 Primary Key
 
@@ -40,7 +40,7 @@ PasswordHash (encrypted password)
 
 Role (newUser | regularUser | Admin)
 
-Constraints & Notes
+##Constraints & Notes
 
 Email must be unique.
 
