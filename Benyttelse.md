@@ -1,120 +1,248 @@
 # UseCase
 <img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />
 
-1️⃣ Users
+Here it is in clean **Markdown format** using collapsible dropdown sections for each table.
 
-Stores system users.
+You can paste this directly into GitHub, Notion, or any Markdown viewer that supports `<details>`.
 
-Primary Key: UserId
+---
 
-Attributes:
+# 📊 Database Structure Overview
 
-FirstName
+---
 
-LastName
+<details>
+<summary><strong>👤 Users</strong></summary>
 
-Email (UNIQUE)
+### Purpose
 
-PasswordHash (encrypted password)
+Stores all system users.
 
-Role (newUser, regularUser, Admin)
+### Primary Key
 
-Notes:
+* `UserId`
 
-Email should be unique.
+### Attributes
 
-Password should be stored as a hash (not plaintext).
+* `FirstName`
+* `LastName`
+* `Email` (**UNIQUE**)
+* `PasswordHash` (encrypted password)
+* `Role` (newUser | regularUser | Admin)
 
-Role can be ENUM or separate Role table if system grows.
+### Constraints & Notes
 
-2️⃣ Buildings
+* `Email` must be unique.
+* `PasswordHash` should store a salted hash (never plaintext).
+* `Role` can be:
 
-Stores physical buildings.
+  * ENUM constraint, or
+  * Separate `Roles` table if scalability is needed.
+* No direct relationships to other tables (unless extended later).
 
-Primary Key: BuildingId
+</details>
 
-Attributes:
+---
 
-Address
+<details>
+<summary><strong>🏢 Buildings</strong></summary>
 
-Relationship:
+### Purpose
 
-One Building → Many Rooms
+Represents physical buildings.
 
-3️⃣ Rooms
+### Primary Key
 
-Represents rooms inside buildings.
+* `BuildingId`
 
-Primary Key: RoomId
-Foreign Key: BuildingId → Buildings
+### Attributes
 
-Relationships:
+* `Address`
 
-One Room → Many Devices
+### Relationships
 
-One Room → Many PlantMonitors
+* **1 : N → Rooms**
 
-Each Room belongs to exactly one Building
+  * One building can contain multiple rooms.
+  * Each room belongs to exactly one building.
 
-4️⃣ Devices
+### Notes
 
-Represents physical sensor devices located in rooms.
+* Keep `Address` atomic (street, postal code, city separated if needed).
+* Can be extended with:
 
-Primary Key: DeviceId
-Foreign Key: RoomId → Rooms
+  * BuildingName
+  * CreatedDate
+  * OwnerId (FK to Users)
 
-Relationships:
+</details>
 
-One Device → Many DeviceMeasurements
+---
 
-Each Device belongs to exactly one Room
+<details>
+<summary><strong>🚪 Rooms</strong></summary>
 
-5️⃣ DeviceMeasurements
+### Purpose
 
-Stores historical environmental readings from devices.
+Represents rooms located inside buildings.
 
-Primary Key: MeasurementId
-Foreign Key: DeviceId → Devices
+### Primary Key
 
-Attributes:
+* `RoomId`
 
-Temperature
+### Foreign Keys
 
-Humidity
+* `BuildingId` → Buildings
 
-Co2
+### Relationships
 
-TimeOfMeasurement
+* **N : 1 → Buildings**
+* **1 : N → Devices**
+* **1 : N → PlantMonitors**
 
-Relationship:
+### Notes
 
-Many Measurements per Device
+* A room must belong to one building.
+* Room could optionally include:
 
-Why separate table?
-This allows:
+  * RoomName
+  * FloorNumber
+  * Size
 
-Historical tracking
+</details>
 
-No overwriting old measurements
+---
 
-Proper normalization
+<details>
+<summary><strong>📡 Devices</strong></summary>
 
-6️⃣ PlantMonitors
+### Purpose
 
-Represents plant water monitoring devices in rooms.
+Represents environmental sensor devices placed in rooms.
 
-Primary Key: MonitorId
-Foreign Key: RoomId → Rooms
+### Primary Key
 
-Attributes:
+* `DeviceId`
 
-WaterLevel (0, 25, 50, 75, 100)
+### Foreign Keys
 
-Relationship:
+* `RoomId` → Rooms
 
-One Room → Many PlantMonitors
+### Relationships
 
-Note: BuildingId was removed to avoid redundancy (it can be derived through Room). 
+* **N : 1 → Rooms**
+* **1 : N → DeviceMeasurements**
+
+### Notes
+
+* Each device belongs to exactly one room.
+* Device metadata could be added:
+
+  * SerialNumber
+  * InstallationDate
+  * Status (Active/Inactive)
+
+</details>
+
+---
+
+<details>
+<summary><strong>📊 DeviceMeasurements</strong></summary>
+
+### Purpose
+
+Stores historical environmental measurements recorded by devices.
+
+### Primary Key
+
+* `MeasurementId`
+
+### Foreign Keys
+
+* `DeviceId` → Devices
+
+### Attributes
+
+* `Temperature`
+* `Humidity`
+* `Co2`
+* `TimeOfMeasurement`
+
+### Relationships
+
+* **N : 1 → Devices**
+
+  * Many measurements per device.
+
+### Notes
+
+* Allows full historical tracking.
+* Should index:
+
+  * `DeviceId`
+  * `TimeOfMeasurement`
+* Consider constraints on valid value ranges (e.g., Temperature ≥ -50).
+
+</details>
+
+---
+
+<details>
+<summary><strong>🌱 PlantMonitors</strong></summary>
+
+### Purpose
+
+Represents plant water-level monitoring devices placed in rooms.
+
+### Primary Key
+
+* `MonitorId`
+
+### Foreign Keys
+
+* `RoomId` → Rooms
+
+### Attributes
+
+* `WaterLevel` (0 | 25 | 50 | 75 | 100)
+
+### Relationships
+
+* **N : 1 → Rooms**
+
+  * Many plant monitors per room.
+
+### Notes
+
+* `WaterLevel` should use:
+
+  * CHECK constraint, or
+  * ENUM type.
+* `BuildingId` is intentionally NOT included
+  (it can be derived via Room → Building).
+
+</details>
+
+---
+
+# 🔗 Relationship Summary
+
+* **Building 1 → N Rooms**
+* **Room 1 → N Devices**
+* **Device 1 → N DeviceMeasurements**
+* **Room 1 → N PlantMonitors**
+
+---
+
+# ✅ Design Properties
+
+* Fully normalized (3NF)
+* No redundancy
+* No transitive dependencies
+* Correct foreign key placement (always on the “many” side)
+* Supports historical sensor data
+* Scalable and production-ready
+ 
 
 <img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
