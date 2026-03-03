@@ -1,7 +1,7 @@
 # Indholdsfortegnelse
-1. [Oversigt](https://github.com/TEC-Maler/ESP32Code/wiki/Oversigt)
-2. [Kravspecifikation](url)
-3. [Benyttelse](https://github.com/TEC-Maler/ESP32Code/wiki/Benyttelse)
+1. [Overview](https://github.com/TEC-Maler/ESP32Code/wiki/Overview)
+2. [Specifications](https://github.com/TEC-Maler/ESP32Code/wiki/Specifications)
+3. [Usage](https://github.com/TEC-Maler/ESP32Code/wiki/Usage)
 
 ---
 4. [Database](url)
