@@ -17,10 +17,44 @@ Rooms->Devices is one-to-many
 Rooms->PlantMonitors is one-to-many  
 Buildings->Rooms is one-to-many  
 
-<img width="1536" height="1024" alt="ChatGPT Image Mar 3, 2026, 02_00_28 PM" src="https://github.com/user-attachments/assets/996e1767-4e11-4bbf-84ef-23c2e884be11" />
 <img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
+<details> <summary><strong>👤 Users</strong></summary>
+Purpose
 
+Stores all system users.
+
+Primary Key
+
+UserId
+
+Attributes
+
+FirstName
+
+LastName
+
+Email (UNIQUE)
+
+PasswordHash (encrypted password)
+
+Role (newUser | regularUser | Admin)
+
+Constraints & Notes
+
+Email must be unique.
+
+PasswordHash should store a salted hash (never plaintext).
+
+Role can be:
+
+ENUM constraint, or
+
+Separate Roles table if scalability is needed.
+
+No direct relationships to other tables (unless extended later).
+
+</details>
 
 # Flowchart
 
