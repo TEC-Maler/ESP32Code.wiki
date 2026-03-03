@@ -18,6 +18,7 @@ Rooms->PlantMonitors is one-to-many
 Buildings->Rooms is one-to-many  
 
 <img width="1536" height="1024" alt="ChatGPT Image Mar 3, 2026, 02_00_28 PM" src="https://github.com/user-attachments/assets/996e1767-4e11-4bbf-84ef-23c2e884be11" />
+<img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
 
 
