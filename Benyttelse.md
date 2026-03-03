@@ -1,10 +1,9 @@
 # UseCase
 <img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />  
+
 <img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
 # 📊 Database Structure Overview
-
----
 
 <details>
 <summary><strong>👤 Users</strong></summary>
