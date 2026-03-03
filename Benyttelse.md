@@ -17,6 +17,7 @@ Rooms->Devices is one-to-many
 Rooms->PlantMonitors is one-to-many  
 Buildings->Rooms is one-to-many  
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/83aa87d1-70db-4b34-8aa7-d3414373a691" />
 
 
 
