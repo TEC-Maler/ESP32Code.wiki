@@ -1,11 +1,5 @@
 # UseCase
-<img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />
-
-Here it is in clean **Markdown format** using collapsible dropdown sections for each table.
-
-You can paste this directly into GitHub, Notion, or any Markdown viewer that supports `<details>`.
-
----
+<img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />  
 
 # 📊 Database Structure Overview
 
