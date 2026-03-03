@@ -1,16 +1,21 @@
-# Idé
-Projektet handler om at opbygge målere der kan blive sat op flere steder på TEC lokationer.  
-Målerene skal bruges til opfange data for forskellige parameter
-- Co2
-- Temperatur
-- Luftfugtighed
+# Idea
 
-# Brugerflade
-- Dataen skal vises frem visuelt på et website som kan tilgås af godkendte bruger.  
-- Dataen skal vises i form af mål på et kort over lokalerne på TEC lokationerne.  
-- Der skal være et administrator panel hvor admins kan vælge hvilke sider/info der vises til den enkelte bruger.  
+The project is about building meters that can be installed at multiple locations across TEC sites.
+The meters will be used to collect data for various parameters:
 
-# Udvidelser
-- Vi har også fået til opgave at integrér et projekt fra en gruppe af Automatik elever.  
-  - Deres projekt handler om at at måle mængden af vand tilbage i en automatisk plante-vander.  
-  - Vi skal integrér det så man kan se vandstanden på websitet og eventuelt få besked på telefon når vandmængden falder under et vis niveau.   
+* CO₂
+* Temperature
+* Humidity
+
+# User Interface
+
+* The data must be displayed visually on a website that can be accessed by authorized users.
+* The data must be shown as measurements on a map of the rooms at the TEC locations.
+* There must be an administrator panel where admins can choose which pages/information are shown to each individual user.
+
+# Extensions
+
+* We have also been assigned to integrate a project from a group of Automation students.
+
+  * Their project involves measuring the amount of water remaining in an automatic plant watering system.
+  * We need to integrate it so the water level can be viewed on the website and possibly send a phone notification when the water level falls below a certain threshold.
