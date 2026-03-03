@@ -26,13 +26,13 @@ Buildings->Rooms is one-to-many
 
 Primary Key
 
-UserId  
-Attributes  
-FirstName  
-LastName  
-Email (UNIQUE)  
-PasswordHash (encrypted password)  
-Role (newUser | regularUser | Admin)  
+* UserId  
+* Attributes  
+* FirstName  
+* LastName  
+* Email (UNIQUE)  
+* PasswordHash (encrypted password)  
+* Role (newUser | regularUser | Admin)  
 
 ## Constraints & Notes
 
