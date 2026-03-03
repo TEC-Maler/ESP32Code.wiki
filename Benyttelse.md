@@ -13,9 +13,9 @@
 ### Table 5: PlantMonitors
 #### MonitorId(PK, Unique), BuildingId(FK), RoomId(FK), WaterLevel(0/25/50/75/100).
 
-Rooms->Devices is one-to-many
-Rooms->PlantMonitors is one-to-many
-Buildings->Rooms is one-to-many
+Rooms->Devices is one-to-many  
+Rooms->PlantMonitors is one-to-many  
+Buildings->Rooms is one-to-many  
 
 
 
