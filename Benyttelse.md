@@ -25,20 +25,20 @@ Buildings->Rooms is one-to-many
 ### Stores all system users.
 
 * Primary Key: UserId  
-* Attributes  
+### Attributes  
 * FirstName  
 * LastName  
 * Email (UNIQUE)  
 * PasswordHash (encrypted password)  
 * Role (newUser | regularUser | Admin)  
 
-## Constraints & Notes
+### Constraints & Notes
 
 * Email must be unique.
 * PasswordHash should store a salted hash (never plaintext).
 * Role can be:
-* ENUM constraint, or Separate Roles table if scalability is needed.
-* No direct relationships to other tables (unless extended later).
+  * ENUM constraint, or Separate Roles table if scalability is needed.
+  * No direct relationships to other tables (unless extended later).
 
 </details>
 
