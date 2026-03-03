@@ -17,7 +17,7 @@ Rooms->Devices is one-to-many
 Rooms->PlantMonitors is one-to-many  
 Buildings->Rooms is one-to-many  
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/83aa87d1-70db-4b34-8aa7-d3414373a691" />
+<img width="1536" height="1024" alt="ChatGPT Image Mar 3, 2026, 02_00_28 PM" src="https://github.com/user-attachments/assets/996e1767-4e11-4bbf-84ef-23c2e884be11" />
 
 
 
