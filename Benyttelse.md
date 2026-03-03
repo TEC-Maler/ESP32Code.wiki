@@ -3,12 +3,22 @@
 
 # ER-Diagram
 ### Table 1: Users
-#### userId FirstName, LastName, Email, Password(encrypted), Role(admin/regular user).
+#### UserId(PK, Unqiue) FirstName, LastName, Email, Password(encrypted), Role(newUser, regularUser or Admin).
 ### Table 2: Rooms
-#### roomId, BuildingId, DeviceId.
+#### RoomId(PK, Unique), BuildingId(FK), DeviceId(FK, can be empty).
 ### Table 3: Devices
-#### DeviceId, Temperature, Humidity, Co2, TimeOfMeasurement.
+#### DeviceId(PK, Unique), Temperature, Humidity, Co2, TimeOfMeasurement.
 ### Table 4: Buildings
-#### BuildingId, BuildingNumber, Address
+#### BuildingId(PK, Unique), Address.
+### Table 5: PlantMonitors
+#### MonitorId(PK, Unique), BuildingId(FK), RoomId(FK), WaterLevel(0/25/50/75/100).
+
+Rooms->Devices is one-to-many
+Rooms->PlantMonitors is one-to-many
+Buildings->Rooms is one-to-many
+
+
+
+
 # Flowchart
 
