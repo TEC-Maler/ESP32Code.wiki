@@ -14,6 +14,8 @@ The meters will be used to collect data for various parameters:
 * The data must be shown as measurements on a map of the rooms at the TEC locations.
 * There must be an administrator panel where admins can choose which pages/information are shown to each individual user.
 
+* email validating for new users 
+
 # Extensions
 
 * We have also been assigned to integrate a project from a group of Automation students.
