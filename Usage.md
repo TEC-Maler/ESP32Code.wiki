@@ -5,7 +5,7 @@
 <img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />  
 
 # ER-Diagram
-#### An ER-Diagram shows how the database is structured and how the different tables relate to eachother.
+* An ER-Diagram shows how the database is structured and how the different tables relate to eachother.
 <img width="1011" height="623" alt="image" src="https://github.com/user-attachments/assets/2c111a9b-60d4-46b0-98fc-aa82276535ee" />
 
 ## 📊 Database Structure Overview
