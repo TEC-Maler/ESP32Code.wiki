@@ -6,6 +6,7 @@ The meters will be used to collect data for various parameters:
 * CO₂
 * Temperature
 * Humidity
+* Ask admin for permmition
 
 # User Interface
 
