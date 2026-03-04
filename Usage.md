@@ -29,7 +29,7 @@ Stores all system users.
 * `PasswordHash` (encrypted password)
 * `Role` (newUser | regularUser | Admin)
 
-### Constraints & Notes
+t1 Constraints & Notes
 
 * `Email` must be unique.
 * `PasswordHash` should store a salted hash (never plaintext).
