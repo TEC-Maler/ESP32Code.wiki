@@ -1,6 +1,6 @@
 # UseCase
 #### A UseCase diagram is used to show how the different "actors" interact with the project in the form of the users, database etc.   
-it also visualizes which <<includes>> and <<extends>> are present, meaning which parts of the project triggers another part.
+#### It also visualizes which <<includes>> and <<extends>> are present, meaning which parts of the project triggers another part.
 ---
 <img width="739" height="571" alt="Måler UseCase drawio" src="https://github.com/user-attachments/assets/85391906-5f74-4844-84ab-44403e801d0e" />  
 
