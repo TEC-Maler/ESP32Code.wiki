@@ -232,4 +232,5 @@ Represents plant water-level monitoring devices placed in rooms.
 * **Room 1 → N PlantMonitors**
 
 # Flowchart
+<img width="862" height="342" alt="Project App" src="https://github.com/user-attachments/assets/0ecd371c-9639-41eb-98d2-0e5ce689204f" />
 
