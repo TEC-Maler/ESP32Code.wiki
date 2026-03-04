@@ -1,3 +1,4 @@
+<img width="1300" height="232" alt="image" src="https://github.com/user-attachments/assets/8ad541c3-81af-41dc-9bc0-23248b81f310" />
 <details>
 <summary>Development plan (Total time: 6 weeks)</summary>
 <br>  
