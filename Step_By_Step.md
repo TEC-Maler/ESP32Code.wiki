@@ -1,7 +1,9 @@
-# Development plan (Total time: 6 weeks)
+<details>
+<summary>Development plan (Total time: 6 weeks)</summary>
+<br>  
+
 ## Step 1. (1 week)
 * Pre-Dokumentation
-
 ## Step 2. (1 Week)
 * Develop device
 
@@ -25,3 +27,5 @@
 
 ## Step 9. (1-2 days)
 * Presentation
+
+</details>
